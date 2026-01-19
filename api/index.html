@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/icon.png" type="image/png">
+</head>
+<body>
+    <header>
+        <h1>Products CRUD (PHP + MySQL)</h1>
+    </header>
+
+    <main>
+        <div class="inputs">
+            <input id="productId" placeholder="Product ID (PUT / DELETE)">
+            <input id="title" placeholder="Title">
+            <input id="price" placeholder="Price">
+            <textarea id="description" placeholder="Description"></textarea>
+            <input id="category" placeholder="Category">
+            <input id="image_url" placeholder="Image URL">
+
+            <button onclick="getProducts()">GET</button>
+            <button onclick="createProduct()">POST</button>
+            <button onclick="updateProduct()">PUT</button>
+            <button onclick="deleteProduct()">DELETE</button>
+        </div>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>ID</th><th>Title</th><th>Price</th>
+                    <th>Description</th><th>Category</th><th>Image</th>
+                </tr>
+            </thead>
+            <tbody id="productsTable"></tbody>
+        </table>
+
+        <pre id="result"></pre>
+    </main>
+
+    <footer>
+        &copy; 2026 My REST API Project
+    </footer>
+
+    <script src="script.js"></script>
+</body>

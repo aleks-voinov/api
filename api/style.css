@@ -1,0 +1,152 @@
+/* Reset and base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(90deg, #ff512f, #751440);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    color: #fc84ca;
+    border: #89f7fe;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Input card */
+.inputs {
+    background-color: rgba(255,255,255,0.95);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    margin-bottom: 30px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: #ff512f;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    padding: 12px 20px;
+    margin: 8px 5px 0 0;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+thead {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+}
+
+th, td {
+    padding: 15px 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #ffe0e0;
+    transition: 0.3s;
+}
+
+img {
+    width: 50px;
+    border-radius: 8px;
+}
+
+/* Result / output box */
+#result {
+    background-color: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+    font-family: 'Courier New', monospace;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    white-space: pre-wrap;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(90deg, #dd2476, #ff512f);
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: auto;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    th, td {
+        padding: 10px 8px;
+    }
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .inputs {
+        padding: 20px;
+    }
+}
